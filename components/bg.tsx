@@ -15,7 +15,14 @@ const BgSection: React.FC = () => {
     date : "May 2026 - July 2026",
     role : "Software Engineering Intern",
     location : "Bengaluru, India",
-    details : <>Built scalable backend systems, authentication infrastructure, automated workflows and migrated web applications for enterprise applications</>
+    details : <>Built backend systems, <b className="text-red-500">authentication infrastructure</b>, automated workflows and migrated legacy web applications for enterprise use cases in Java and Spring boot using <b className="text-red-500">agentic coding</b></>
+   },
+   {
+    company : "Students' Web Committee, IIT Guwahti", 
+    date : "April 2026 - Present",
+    role : "Webmaster",
+    location : "Guwahati, India",
+    details : <>Leading development and infrastructure operations of <b className="text-red-500">20+ products</b> serving <b className="text-red-500">10k+</b> campus students and college administrations, operating across <b className="text-red-500">2 on-premises servers</b></>
    },
    {
     company : "Zeron", 

@@ -22,7 +22,7 @@ const Portfolio = () => {
       link: "https://github.com/sgcodes7471/carbon-x",
       date : "Jan 2025 - Feb 2025"
     },
-    {
+  /**  {
       title: "Dream",
       img : "/projects/dream11.png" ,
       subtitle : "Fantasy Cricket Team Recommendation System",
@@ -30,8 +30,8 @@ const Portfolio = () => {
       tags: ["# generative-ai", "# gradient-boost", "# next.js"],
       link: "https://github.com/D11-MP/Dream11-prototype",
       date : "Nov 2024 - Dec 2024"
-    },
-    {
+    },*/
+  /**  {
       title: "Make.it",
       img : "/projects/make.png" ,
       subtitle : "AI-based Website Builder",
@@ -39,8 +39,8 @@ const Portfolio = () => {
       tags: ["# web-containers", "# fast-api", "# parsing"],
       link: "https://github.com/sgcodes7471/make.it",
       date : "Nov 2025 - Ongoing"
-    },
-    {
+    },*/
+  /**  {
       title: "ThreeTube",
       img : "/projects/tube.png" ,
       subtitle : "Ethereum Based Video Streaming WebApp",
@@ -48,7 +48,7 @@ const Portfolio = () => {
       tags: ["# ffmpeg & hls", "# react", "# websockets"],
       link: "https://github.com/Dappers24/ThreeTube",
       date : "Oct 2024 - Nov 2024"
-    },
+    },*/
     {
       title: "Custom Database",
       img : "/projects/db.png" ,
