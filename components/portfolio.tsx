@@ -184,8 +184,8 @@ const Portfolio = () => {
         <div className="max-w-4xl mx-auto mb-12">
           <div className="flex flex-col md:flex-row gap-12 items-start">
             <div className="flex-shrink-0">
-              <div className="w-32 h-32 bg-gray-300 rounded-full overflow-hidden">
-                 <Image src="/profile3.jpeg" alt='profile' width={150} height={150}/>
+              <div className="w-48 h-48 bg-gray-300 rounded-full overflow-hidden">
+                 <Image src="/profile3.jpeg" alt='profile' height={200} width={200}/>
                 {/* <div className="w-full h-full bg-gradient-to-br from-gray-400 to-gray-600"></div> */}
               </div>
             </div>
@@ -202,7 +202,7 @@ const Portfolio = () => {
                 If you’re working on something and want to collaborate with me,{' '}
                 <span className="underline font-medium">
                   <a 
-                  href="mailto:official06srinjoy@gmail.com"
+                  href="mailto:srinjoy.connect@gmail.com"
                   target="_blank"
                   rel="noopener noreferrer">
                      I’d be happy to discuss it.

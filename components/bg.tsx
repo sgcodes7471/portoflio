@@ -17,19 +17,12 @@ const BgSection: React.FC = () => {
     location : "Guwahati, India",
     details : <>Leading development and infrastructure operations of <b className="text-red-500">20+ products</b> serving <b className="text-red-500">10k+</b> campus students and college administrations, operating across <b className="text-red-500">2 on-premises servers</b></>
    },
-      {
-     company : "Indian Institute of Technology Guwahati", 
-     date : "July 2023 - Present",
-     role : "Engineering Undergraduate",
-     location : "Guwahati, India",
-     details : <>Took key <b className="text-red-500">Computer Sciences</b> courses of Data Structures, Networks and Database Management Systems while having a major in Chemistry</>
-    },
    {
-    company : "OLA Consumer", 
+    company : "Ola Consumer", 
     date : "May 2026 - July 2026",
     role : "Software Engineering Intern",
     location : "Bengaluru, India",
-    details : <>Built <b className="text-red-500">authentication infrastructure</b>, automated KYC verifications and migrated legacy web applications for enterprise fintech in Java and Spring boot using <b className="text-red-500">agentic coding</b></>
+    details : <>Built <b className="text-red-500">authentication infrastructure</b> for microservices and <b className="text-red-500">automated KYC verifications</b> for enterprise fintech applications in Java and Spring Boot</>
    },
    {
     company : "Zeron", 
@@ -51,7 +44,14 @@ const BgSection: React.FC = () => {
      role : "Full-Stack Developer Intern",
      location : "Remote",
      details : <>Worked with <b className = "text-red-500">Next.js</b>, <b className = "text-red-500">JavaScript</b> and <b className = "text-red-500">LLMs</b> to make AI Advertisement SDKs and Dashboards</>
-    }
+    },
+    {
+     company : "Indian Institute of Technology Guwahati", 
+     date : "July 2023 - Present",
+     role : "Engineering Undergraduate",
+     location : "Guwahati, India",
+     details : <>Took key <b className="text-red-500">Computer Sciences</b> courses of Data Structures, Networks and Database Management Systems while having a major in Chemistry</>
+    },
   ];
 
   const [openedSection , setOpenedSection] = useState(-1);
@@ -85,7 +85,10 @@ const BgSection: React.FC = () => {
                   <div className="absolute w-3 h-3 bg-gray-300 rounded-full -left-1.5 mt-2.5"></div>
                     <div className="text-2xl font-semibold mb-2">
                       {work.role}
-                      
+                      <span className="text-xl font-bold text-gray-500 ml-4 ">
+                        {openedSection === index ? "−" : "+"}
+                      </span>
+
                     </div>
                     
                     <div className="font-semibold text-gray-700 ">
