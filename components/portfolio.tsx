@@ -103,12 +103,12 @@ const Portfolio = () => {
             {' • '}
             Working with {' '}
             <span className='font-semibold'>
-              Go & Applied ML 
+              Applied AI and Go
             </span>
           </p> 
 
           <p className="text-lg md:text-xl text-gray-600 tracking-widest uppercase">
-            Software Engineering, Web2, AI Engineering
+            Software Engineering, Backend development, AI Engineering 
           </p>
            
           <Connect/>
@@ -197,9 +197,7 @@ const Portfolio = () => {
               <p className="text-xl md:text-2xl text-gray-700 leading-relaxed">
                 You can reach out to me through any preferred platform.
               </p>
-              <p className="text-xl md:text-2xl text-gray-700 leading-relaxed">
-                I look forward to connecting with you.
-              </p>
+          
               <p className="text-xl md:text-2xl text-gray-700 leading-relaxed pt-8">
                 If you’re working on something and want to collaborate with me,{' '}
                 <span className="underline font-medium">

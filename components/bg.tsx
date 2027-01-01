@@ -10,6 +10,20 @@ interface Skill {
 
 const BgSection: React.FC = () => {
   const works: Skill[] = [
+    {
+    company : "Students' Web Committee, IIT Guwahti", 
+    date : "April 2026 - Present",
+    role : "Webmaster",
+    location : "Guwahati, India",
+    details : <>Leading development and infrastructure operations of <b className="text-red-500">20+ products</b> serving <b className="text-red-500">10k+</b> campus students and college administrations, operating across <b className="text-red-500">2 on-premises servers</b></>
+   },
+      {
+     company : "Indian Institute of Technology Guwahati", 
+     date : "July 2023 - Present",
+     role : "Engineering Undergraduate",
+     location : "Guwahati, India",
+     details : <>Took key <b className="text-red-500">Computer Sciences</b> courses of Data Structures, Networks and Database Management Systems while having a major in Chemistry</>
+    },
    {
     company : "OLA Consumer", 
     date : "May 2026 - July 2026",
@@ -18,16 +32,9 @@ const BgSection: React.FC = () => {
     details : <>Built backend systems, <b className="text-red-500">authentication infrastructure</b>, automated workflows and migrated legacy web applications for enterprise use cases in Java and Spring boot using <b className="text-red-500">agentic coding</b></>
    },
    {
-    company : "Students' Web Committee, IIT Guwahti", 
-    date : "April 2026 - Present",
-    role : "Webmaster",
-    location : "Guwahati, India",
-    details : <>Leading development and infrastructure operations of <b className="text-red-500">20+ products</b> serving <b className="text-red-500">10k+</b> campus students and college administrations, operating across <b className="text-red-500">2 on-premises servers</b></>
-   },
-   {
     company : "Zeron", 
     date : "Dec 2025",
-    role : "Engineering Intern",
+    role : "Research Engineering Intern",
     location : "Remote",
     details : <>Researched on building quantitative model for <b className="text-red-500">Cyber-Exploitations detection</b> as result of human errors</>
    },
@@ -44,13 +51,6 @@ const BgSection: React.FC = () => {
      role : "Full-Stack Developer Intern",
      location : "Remote",
      details : <>Worked with <b className = "text-red-500">Next.js</b> and <b className = "text-red-500">LLMs</b> to make AI Advertisement SDKs and Dashboards</>
-    },
-    {
-     company : "Indian Institute of Technology", 
-     date : "July 2023 - Present",
-     role : "Engineering Undergraduate",
-     location : "Guwahati, India",
-     details : <>Took key <b className="text-red-500">Computer Sciences</b> courses of Data Structures, Networks and Database Management Systems while having a major in Chemistry</>
     }
   ];
 
