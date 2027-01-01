@@ -121,7 +121,7 @@ const Portfolio = () => {
       <BgSection/>
       
 
-      {/* Projects Section */}
+      {/* Projects Section 
       <section id="projects" className="py-20 px-8">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-16">
@@ -177,7 +177,7 @@ const Portfolio = () => {
           </Link>
         </div>
       </section>
-         
+      */}         
 
       {/* Contact Section */}
       <section className="py-32 px-8 bg-transparent">
