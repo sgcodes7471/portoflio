@@ -29,7 +29,7 @@ const BgSection: React.FC = () => {
     date : "May 2026 - July 2026",
     role : "Software Engineering Intern",
     location : "Bengaluru, India",
-    details : <>Built backend systems, <b className="text-red-500">authentication infrastructure</b>, automated workflows and migrated legacy web applications for enterprise use cases in Java and Spring boot using <b className="text-red-500">agentic coding</b></>
+    details : <>Built <b className="text-red-500">authentication infrastructure</b>, automated KYC verifications and migrated legacy web applications for enterprise fintech in Java and Spring boot using <b className="text-red-500">agentic coding</b></>
    },
    {
     company : "Zeron", 
@@ -38,19 +38,19 @@ const BgSection: React.FC = () => {
     location : "Remote",
     details : <>Researched on building quantitative model for <b className="text-red-500">Cyber-Exploitations detection</b> as result of human errors</>
    },
-   {
+ /**  {
      company : "Hacktoberfest", 
      date : "Oct 2025",
      role : "Open Source Contributor",
      location : "Remote",
      details : <>Contributed using <b className = "text-red-500">JavaScript</b> and <b className = "text-red-500">Supabase</b> to build content moderation system and a serverless realtime chat feature</>
-   },
+   },*/
    {
      company : "3102 Labs", 
      date : "May 2025 - Jun 2025",
      role : "Full-Stack Developer Intern",
      location : "Remote",
-     details : <>Worked with <b className = "text-red-500">Next.js</b> and <b className = "text-red-500">LLMs</b> to make AI Advertisement SDKs and Dashboards</>
+     details : <>Worked with <b className = "text-red-500">Next.js</b>, <b className = "text-red-500">JavaScript</b> and <b className = "text-red-500">LLMs</b> to make AI Advertisement SDKs and Dashboards</>
     }
   ];
 
@@ -70,7 +70,7 @@ const BgSection: React.FC = () => {
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold tracking-wider mb-16">
-            EXPERIENCE & EDUCATION
+            EXPERIENCE, EDUCATION & EXTRACURRICULAR
           </h2>
         </div>
 

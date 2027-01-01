@@ -90,10 +90,14 @@ const Portfolio = () => {
 
       {/* Hero Section */}
       <section className="min-h-screen flex flex-col items-center justify-center px-8 mt-4">
-        <div className="max-w-5xl text-center space-y-8">
-          <h1 className="text-6xl md:text-7xl font-bold tracking-tight mb-1">
+        <div className="max-w-5xl text-center">
+          <h1 className="text-6xl md:text-7xl font-bold tracking-tight mb-8">
             SRINJOY GHOSH<span className='text-red-500 text-6xl md:text-7xl font-bold'>.</span>
           </h1>
+
+          <p className="text-lg md:text-xl text-gray-600 tracking-widest uppercase">
+           Backend Engineering & Applied AI, Working with Go and TypeScript
+          </p> 
 
           <p className={`text-lg text-gray-700 font-sans`}>
             Based in {' '}
@@ -101,14 +105,10 @@ const Portfolio = () => {
               Kolkata, India
             </span>
             {' • '}
-            Working with {' '}
+            Open to {' '}
             <span className='font-semibold'>
-              Applied AI and Go
+              entry-level roles and internships
             </span>
-          </p> 
-
-          <p className="text-lg md:text-xl text-gray-600 tracking-widest uppercase">
-            Software Engineering, Backend development, AI Engineering 
           </p>
            
           <Connect/>
@@ -180,12 +180,12 @@ const Portfolio = () => {
       */}         
 
       {/* Contact Section */}
-      <section className="py-32 px-8 bg-transparent">
+      <section className="py-48 px-8 bg-transparent">
         <div className="max-w-4xl mx-auto mb-12">
           <div className="flex flex-col md:flex-row gap-12 items-start">
             <div className="flex-shrink-0">
               <div className="w-32 h-32 bg-gray-300 rounded-full overflow-hidden">
-                 <Image src="/profile2.jpg" alt='profile' width={130} height={130}/>
+                 <Image src="/profile3.jpeg" alt='profile' width={150} height={150}/>
                 {/* <div className="w-full h-full bg-gradient-to-br from-gray-400 to-gray-600"></div> */}
               </div>
             </div>
