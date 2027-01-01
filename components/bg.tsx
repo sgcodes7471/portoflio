@@ -10,12 +10,19 @@ interface Skill {
 
 const BgSection: React.FC = () => {
   const works: Skill[] = [
-    {
+   {
+    company : "OLA Consumer", 
+    date : "May 2026 - July 2026",
+    role : "Software Engineering Intern",
+    location : "Bengaluru, India",
+    details : <>Built scalable backend systems, authentication infrastructure, automated workflows and migrated web applications for enterprise applications</>
+   },
+   {
     company : "Zeron", 
     date : "Dec 2025",
     role : "Engineering Intern",
     location : "Remote",
-    details : <>Researching to design Taxanomy, generating <b className="text-red-500">Synthetic Datasets</b>, and building and implementation of Quantitative Models for <b className="text-red-500">Cyber-Exploitations detection</b></>
+    details : <>Researched on building quantitative model for <b className="text-red-500">Cyber-Exploitations detection</b> as result of human errors</>
    },
    {
      company : "Hacktoberfest", 
@@ -25,11 +32,11 @@ const BgSection: React.FC = () => {
      details : <>Contributed using <b className = "text-red-500">JavaScript</b> and <b className = "text-red-500">Supabase</b> to build content moderation system and a serverless realtime chat feature</>
    },
    {
-     company : "Zeroes Research Labs", 
+     company : "3102 Labs", 
      date : "May 2025 - Jun 2025",
      role : "Full-Stack Developer Intern",
      location : "Remote",
-     details : <>Worked with <b className = "text-red-500">Next.js</b> and <b className = "text-red-500">LLMs</b> to make AI Advertisement pipelines and Dashboards</>
+     details : <>Worked with <b className = "text-red-500">Next.js</b> and <b className = "text-red-500">LLMs</b> to make AI Advertisement SDKs and Dashboards</>
     },
     {
      company : "Indian Institute of Technology", 

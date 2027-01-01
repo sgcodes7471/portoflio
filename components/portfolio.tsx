@@ -103,12 +103,12 @@ const Portfolio = () => {
             {' • '}
             Working with {' '}
             <span className='font-semibold'>
-              Go & Systems 
+              Go & Applied ML 
             </span>
           </p> 
 
           <p className="text-lg md:text-xl text-gray-600 tracking-widest uppercase">
-            Software Engineering, Web2, AI Automation, Open Source Contributions
+            Software Engineering, Web2, AI Engineering
           </p>
            
           <Connect/>
